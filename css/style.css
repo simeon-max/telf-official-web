@@ -1,0 +1,295 @@
+
+/* =================================
+   TELF OFFICIAL WEBSITE
+   Gold and Black Identity
+================================= */
+
+:root {
+    --gold: #D4AF37;
+    --black: #080808;
+    --charcoal: #171717;
+    --white: #FFFFFF;
+    --cream: #F5F1E7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--white);
+    color: var(--black);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--black);
+    border-bottom: 2px solid var(--gold);
+}
+
+.navbar {
+    min-height: 85px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logo-mark {
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    padding: 7px;
+    font-size: 20px;
+}
+
+.logo-name small {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 600px;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.95),
+            rgba(0,0,0,0.65)
+        );
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    display: block;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: #dddddd;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.btn-primary:hover {
+    background: var(--white);
+}
+
+.btn-secondary {
+    border: 1px solid var(--gold);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 85px 8%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 12px;
+}
+
+/* PROGRAMMES */
+
+.programmes {
+    background: var(--cream);
+    max-width: 100%;
+}
+
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.programme-card {
+    background: var(--white);
+    padding: 30px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.programme-card h3 {
+    margin-bottom: 15px;
+}
+
+/* LEADERSHIP */
+
+.text-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #927016;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* MEMBERSHIP */
+
+.join-section {
+    background: var(--black);
+    color: var(--white);
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.join-section h2 {
+    color: var(--gold);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.join-section p {
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    color: var(--white);
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 2px solid var(--gold);
+}
+
+footer h3 {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.footer-motto {
+    color: var(--gold);
+    margin: 15px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .programme-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+}
